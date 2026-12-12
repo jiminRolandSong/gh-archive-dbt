@@ -1,5 +1,8 @@
 # gh-archive-dbt
 
+> **Archived on 2026-11-29.** This Snowflake version is no longer running: Snowflake, the laptop Airflow and the v1 Lambda were removed, so the live demo and screenshots below show it as it was.
+> The current version, with Iceberg on S3, a daily job on MWAA Serverless and a query-engine benchmark, is [gh-archive-lakehouse](https://github.com/jiminRolandSong/gh-archive-lakehouse).
+
 A production dbt project that transforms hourly GitHub event data from [GH Archive](https://www.gharchive.org/) into trending repository rankings, contributor retention cohorts, and activity trend analysis, running on Snowflake.
 
 ---
